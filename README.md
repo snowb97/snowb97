@@ -5,7 +5,7 @@
 **Étudiant en BTS SIO option SLAM** · Campus Notre-Dame du Roc, La Roche-sur-Yon · 2025 – 2027
 
 Je construis des applications web et mobiles, surtout avec **Laravel**, et je m'amuse à en inventer qui me servent vraiment.
-<br/>🎯 **Je recherche une alternance (licence pro informatique) à la rentrée 2027.**
+<br/>🎯 **En recherche d'alternance.**
 
 <br/>
 
@@ -24,7 +24,7 @@ Je construis des applications web et mobiles, surtout avec **Laravel**, et je m'
 
 ## ⚡ Projet perso · Hermès
 
-> **Mon tableau de bord personnel.** Une seule application pour suivre ma journée : météo, mails non lus, rappels, tâches et clients.
+> **Tableau de bord personnel.** Application de gestion personnelle, tableau de bord privé : météo, mails non lus, rappels, tâches et clients.
 
 <div align="center">
 
@@ -95,7 +95,7 @@ Un même système décliné en plusieurs applications qui partagent une API comm
 </tr>
 </table>
 
-<sub>Les dépôts de cours sont hébergés sur le GitLab de mon établissement. Captures et démonstrations disponibles sur demande.</sub>
+<sub>Les dépôts de cours hébergés sur un GitLab privé. Captures et démonstrations disponibles sur demande.</sub>
 
 <br/>
 
