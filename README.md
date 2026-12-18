@@ -28,8 +28,9 @@ Je construis des applications web et mobiles, surtout avec **Laravel**, et je m'
 
 <div align="center">
 
-<img src="assets/hermes-dashboard.png" alt="Hermès, tableau de bord" width="49%"/> <img src="assets/hermes-todo.png" alt="Hermès, todolist kanban" width="49%"/>
-<img src="assets/hermes-calendar.png" alt="Hermès, calendrier" width="49%"/> <img src="assets/hermes-clients.png" alt="Hermès, arbre des clients" width="49%"/>
+<img src="assets/hermes-dashboard.png" alt="Hermès, tableau de bord" width="49%"/>
+<!-- <img src="assets/hermes-todo.png" alt="Hermès, todolist kanban" width="49%"/> -->
+<!-- <img src="assets/hermes-calendar.png" alt="Hermès, calendrier" width="49%"/> <img src="assets/hermes-clients.png" alt="Hermès, arbre des clients" width="49%"/> -->
 
 </div>
 
