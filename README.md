@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6d5dfc&height=190&section=header&text=Aaron%20Bonnin&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=D%C3%A9veloppeur%20web%20%26%20applicatif&descAlignY=60&descSize=20" alt="Aaron Bonnin" width="100%"/>
+<img src="assets/banner.svg" alt="Aaron Bonnin, développeur web et applicatif" width="100%"/>
 
 **Étudiant en BTS SIO option SLAM** · Campus Notre-Dame du Roc, La Roche-sur-Yon · 2025 – 2027
 
@@ -112,6 +112,6 @@ Un même système décliné en plusieurs applications qui partagent une API comm
 
 **Un projet, un stage, une alternance ? Écris-moi, je réponds vite.** 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d5dfc,100:0f172a&height=100&section=footer" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt=""/>
 
 </div>
