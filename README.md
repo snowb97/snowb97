@@ -39,6 +39,7 @@ Je construis des applications web et mobiles, surtout avec **Laravel**, et je m'
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Resend](https://img.shields.io/badge/Resend-111111?style=flat-square&logo=resend&logoColor=white)
 
 | | |
@@ -104,13 +105,13 @@ Un même système décliné en plusieurs applications qui partagent une API comm
 **Back** · Laravel, PHP, API REST, Sanctum, MySQL, Supabase (Postgres)
 **Front** · Blade, Vue, Next.js, TypeScript, Tailwind CSS
 **Mobile** · Flutter
-**Outils** · Docker, Git, GitLab CI, Vercel, Linux
+**Outils** · Docker, Git, GitLab CI, Vercel, Cloudflare, Linux
 
 <br/>
 
 <div align="center">
 
-**Un projet, un stage, une alternance ? Écris-moi, je réponds vite.** 👋
+**Mon profil vous intéresse ? N'hésitez pas à me contacter, je vous répondrai avec plaisir.**
 
 <img src="assets/footer.svg" width="100%" alt=""/>
 
